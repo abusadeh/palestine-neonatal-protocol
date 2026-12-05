@@ -6,11 +6,12 @@
     "category": "SECTION A: Labor Ward & Resuscitation",
     "icon": "local_hospital",
     "pageStart": 16,
-    "pageEnd": 34,
+    "pageEnd": 35,
     "topics": [
       {
         "id": "labor_ward_calls",
         "title": "Labor Ward Calls",
+        "heading": "Labor Ward Calls",
         "page": 17,
         "keywords": [
           "Labor Ward Calls",
@@ -20,6 +21,7 @@
       {
         "id": "antenatal_neonatal_counselling",
         "title": "Antenatal Neonatal Counselling",
+        "heading": "Antenatal Neonatal Counselling",
         "page": 18,
         "keywords": [
           "Antenatal Neonatal Counselling",
@@ -29,6 +31,7 @@
       {
         "id": "neonatal_resuscitation_program_nrp",
         "title": "Neonatal Resuscitation Program (NRP)",
+        "heading": "■ Neonatal Resuscitation",
         "page": 19,
         "keywords": [
           "Neonatal Resuscitation",
@@ -38,7 +41,8 @@
       {
         "id": "early_essential_newborn_care_eenc",
         "title": "Early Essential Newborn Care (EENC)",
-        "page": 16,
+        "heading": "Early Essential Newborn Care:",
+        "page": 22,
         "keywords": [
           "Early Essential Newborn Care",
           "EENC"
@@ -47,6 +51,7 @@
       {
         "id": "kangaroo_mother_care_kmc",
         "title": "Kangaroo Mother Care (KMC)",
+        "heading": "Kangaroo Mother Care (KMC)",
         "page": 34,
         "keywords": [
           "Kangaroo Mother Care",
@@ -61,12 +66,13 @@
     "title": "SECTION B: Normal Nursery & Well Newborn",
     "category": "SECTION B: Normal Nursery & Well Newborn",
     "icon": "local_hospital",
-    "pageStart": 1,
-    "pageEnd": 105,
+    "pageStart": 36,
+    "pageEnd": 109,
     "topics": [
       {
         "id": "physical_examination_of_the_newborn",
         "title": "Physical Examination of the Newborn",
+        "heading": "Physical Examination of the Newborn",
         "page": 36,
         "keywords": [
           "Physical Examination of the Newborn",
@@ -76,7 +82,8 @@
       {
         "id": "identifying_newborn_with_danger_signs",
         "title": "Identifying Newborn with Danger Signs",
-        "page": 31,
+        "heading": "Identifying Newborn with Danger Signs",
+        "page": 40,
         "keywords": [
           "Identifying Newborn with Danger Signs",
           "Danger Signs"
@@ -85,6 +92,7 @@
       {
         "id": "well_baby_nursery_comprehensive_care",
         "title": "Well Baby Nursery Comprehensive Care",
+        "heading": "Well Baby Nursery Comprehensive Care",
         "page": 42,
         "keywords": [
           "Well Baby Nursery Comprehensive Care",
@@ -94,7 +102,8 @@
       {
         "id": "breastfeeding_procedure_and_maternal_support",
         "title": "Breastfeeding Procedure and Maternal Support",
-        "page": 26,
+        "heading": "Baby friendly hospital initiative and Breastfeeding",
+        "page": 45,
         "keywords": [
           "Breastfeeding Procedure",
           "Breastfeeding"
@@ -103,6 +112,7 @@
       {
         "id": "infection_control_and_prevention",
         "title": "Infection Control and Prevention",
+        "heading": "Infection Control and Prevention",
         "page": 49,
         "keywords": [
           "Infection Control and Prevention",
@@ -112,6 +122,7 @@
       {
         "id": "no_urine_output_in_2448_hours",
         "title": "No Urine Output in 24-48 Hours",
+        "heading": "No Urine Output in 24-48 Hours",
         "page": 52,
         "keywords": [
           "No Urine Output in 24",
@@ -121,6 +132,7 @@
       {
         "id": "no_stool_in_48_hours",
         "title": "No Stool in 48 Hours",
+        "heading": "No Stool in 48 Hours",
         "page": 53,
         "keywords": [
           "No Stool in 48 Hours",
@@ -130,6 +142,7 @@
       {
         "id": "newborn_blood_spot_testing_screening",
         "title": "Newborn Blood Spot Testing (Screening)",
+        "heading": "Newborn Blood Spot Testing for Congenital",
         "page": 54,
         "keywords": [
           "Newborn Blood Spot Testing",
@@ -139,6 +152,7 @@
       {
         "id": "newborn_hearing_screening",
         "title": "Newborn Hearing Screening",
+        "heading": "Newborn Hearing Screening",
         "page": 55,
         "keywords": [
           "Newborn Hearing Screening",
@@ -148,6 +162,7 @@
       {
         "id": "sacral_dimples_evaluation",
         "title": "Sacral Dimples Evaluation",
+        "heading": "Sacral Dimples",
         "page": 57,
         "keywords": [
           "Sacral Dimples"
@@ -156,6 +171,7 @@
       {
         "id": "developmental_dysplasia_of_the_hip_ddh",
         "title": "Developmental Dysplasia of the Hip (DDH)",
+        "heading": "Developmental Dysplasia of the Hip (DDH)",
         "page": 58,
         "keywords": [
           "Developmental Dysplasia of the Hip",
@@ -165,6 +181,7 @@
       {
         "id": "early_onset_sepsis_eos",
         "title": "Early Onset Sepsis (EOS)",
+        "heading": "Early Onset Sepsis (EOS)",
         "page": 60,
         "keywords": [
           "Early Onset Sepsis",
@@ -174,6 +191,7 @@
       {
         "id": "umbilical_cord_care_and_delayed_clamping",
         "title": "Umbilical Cord Care and Delayed Clamping",
+        "heading": "Delayed Cord Clamping and Umbilical Cord Care",
         "page": 67,
         "keywords": [
           "Umbilical Cord Care",
@@ -183,7 +201,8 @@
       {
         "id": "neonatal_jaundice__phototherapy_guidelines",
         "title": "Neonatal Jaundice & Phototherapy Guidelines",
-        "page": 43,
+        "heading": "Neonatal Jaundice",
+        "page": 74,
         "keywords": [
           "Neonatal Jaundice",
           "Hyperbilirubinemia"
@@ -192,6 +211,7 @@
       {
         "id": "neonatal_cholestasis_and_liver_disease",
         "title": "Neonatal Cholestasis and Liver Disease",
+        "heading": "Approach to neonatal cholestasis",
         "page": 80,
         "keywords": [
           "Neonatal Cholestasis",
@@ -201,6 +221,7 @@
       {
         "id": "antenatal_diagnosis_of_hydronephrosis",
         "title": "Antenatal Diagnosis of Hydronephrosis",
+        "heading": "Antenatal Diagnosis of Hydronephrosis",
         "page": 82,
         "keywords": [
           "Antenatal Diagnosis of Hydronephrosis",
@@ -210,7 +231,8 @@
       {
         "id": "hypoglycemia_protocol",
         "title": "Hypoglycemia Protocol",
-        "page": 34,
+        "heading": "Hypoglycemia",
+        "page": 85,
         "keywords": [
           "Hypoglycemia",
           "Neonatal Hypoglycemia"
@@ -219,6 +241,7 @@
       {
         "id": "newborn_falls_management",
         "title": "Newborn Falls Management",
+        "heading": "Newborn falls – Management Protocol",
         "page": 95,
         "keywords": [
           "Newborn Falls",
@@ -228,7 +251,8 @@
       {
         "id": "developmental_care_in_normal_nursery",
         "title": "Developmental Care in Normal Nursery",
-        "page": 1,
+        "heading": "Developmental Care in Normal Newborn",
+        "page": 98,
         "keywords": [
           "Developmental Care in Normal Nursery"
         ]
@@ -236,6 +260,7 @@
       {
         "id": "critical_congenital_heart_disease_cchd_screening",
         "title": "Critical Congenital Heart Disease (CCHD) Screening",
+        "heading": "Critical Congenital Heart Disease Screening",
         "page": 100,
         "keywords": [
           "Critical Congenital Heart Disease",
@@ -245,6 +270,7 @@
       {
         "id": "neonatal_conjunctivitis",
         "title": "Neonatal Conjunctivitis",
+        "heading": "Neonatal Conjunctivitis",
         "page": 105,
         "keywords": [
           "Neonatal Conjunctivitis",
@@ -259,12 +285,13 @@
     "title": "SECTION C: NICU - Admission & Referral",
     "category": "SECTION C: NICU - Admission & Referral",
     "icon": "local_hospital",
-    "pageStart": 111,
+    "pageStart": 110,
     "pageEnd": 119,
     "topics": [
       {
         "id": "referral_protocol_among_palestinian_hospitals",
         "title": "Referral Protocol among Palestinian Hospitals",
+        "heading": "Referral Protocol among Palestinian Hospitals in the West",
         "page": 111,
         "keywords": [
           "Referral Protocol among Palestinian Hospitals",
@@ -274,6 +301,7 @@
       {
         "id": "neonatal_transport_protocol",
         "title": "Neonatal Transport Protocol",
+        "heading": "Transport Protocol",
         "page": 114,
         "keywords": [
           "Transport Protocol",
@@ -283,6 +311,7 @@
       {
         "id": "admission_criteria_to_nicu",
         "title": "Admission Criteria to NICU",
+        "heading": "Admission Criteria to NICU",
         "page": 118,
         "keywords": [
           "Admission Criteria to NICU"
@@ -291,6 +320,7 @@
       {
         "id": "discharge_criteria_from_nicu",
         "title": "Discharge Criteria from NICU",
+        "heading": "Discharge Criteria from NICU:",
         "page": 119,
         "keywords": [
           "Discharge Criteria from NICU"
@@ -304,12 +334,13 @@
     "title": "SECTION C: NICU - Prematurity Care",
     "category": "SECTION C: NICU - Prematurity Care",
     "icon": "local_hospital",
-    "pageStart": 121,
-    "pageEnd": 138,
+    "pageStart": 120,
+    "pageEnd": 146,
     "topics": [
       {
         "id": "babies_born_at_margins_of_viability",
         "title": "Babies Born at Margins of Viability",
+        "heading": "Babies Born at Margins of Viability",
         "page": 121,
         "keywords": [
           "Margins of Viability",
@@ -319,6 +350,7 @@
       {
         "id": "bundle_of_care__golden_hour_32_weeks",
         "title": "Bundle of Care & Golden Hour (<32 Weeks)",
+        "heading": "Bundle of care and Golden hour practices for babies born",
         "page": 124,
         "keywords": [
           "Bundle of care",
@@ -328,6 +360,7 @@
       {
         "id": "pain_management_in_nicu",
         "title": "Pain Management in NICU",
+        "heading": "Pain Management in NICU",
         "page": 134,
         "keywords": [
           "Pain Management in NICU"
@@ -336,6 +369,7 @@
       {
         "id": "developmental_care_for_premature_babies",
         "title": "Developmental Care for Premature Babies",
+        "heading": "Developmental Care for Premature Babies",
         "page": 138,
         "keywords": [
           "Developmental Care for Premature Babies"
@@ -344,7 +378,8 @@
       {
         "id": "retinopathy_of_prematurity_rop",
         "title": "Retinopathy of Prematurity (ROP)",
-        "page": 124,
+        "heading": "Retinopathy of Prematurity",
+        "page": 142,
         "keywords": [
           "Retinopathy of Prematurity",
           "ROP"
@@ -358,13 +393,14 @@
     "title": "SECTION C: NICU - Respiratory & Ventilation",
     "category": "SECTION C: NICU - Respiratory & Ventilation",
     "icon": "local_hospital",
-    "pageStart": 19,
-    "pageEnd": 199,
+    "pageStart": 147,
+    "pageEnd": 201,
     "topics": [
       {
         "id": "neonatal_respiratory_distress_syndrome_rds",
         "title": "Neonatal Respiratory Distress Syndrome (RDS)",
-        "page": 114,
+        "heading": "Neonatal Respiratory Distress syndrome",
+        "page": 148,
         "keywords": [
           "Respiratory Distress syndrome",
           "RDS"
@@ -373,7 +409,8 @@
       {
         "id": "meconium_aspiration_syndrome_mas",
         "title": "Meconium Aspiration Syndrome (MAS)",
-        "page": 148,
+        "heading": "Meconium Aspiration Syndrome",
+        "page": 153,
         "keywords": [
           "Meconium Aspiration syndrome",
           "MAS"
@@ -382,6 +419,7 @@
       {
         "id": "mechanical_ventilation_and_oxygen_therapy",
         "title": "Mechanical Ventilation and Oxygen Therapy",
+        "heading": "Mechanical Ventilation and Oxygen Therapy",
         "page": 156,
         "keywords": [
           "Mechanical Ventilation and Oxygen Therapy"
@@ -390,7 +428,8 @@
       {
         "id": "continuous_positive_airway_pressure_cpap",
         "title": "Continuous Positive Airway Pressure (CPAP)",
-        "page": 114,
+        "heading": "Continuous Positive Airway Pressure (CPAP)",
+        "page": 161,
         "keywords": [
           "Continuous Positive Airway Pressure",
           "CPAP"
@@ -399,7 +438,8 @@
       {
         "id": "high_frequency_oscillatory_ventilation_hfov",
         "title": "High Frequency Oscillatory Ventilation (HFOV)",
-        "page": 127,
+        "heading": "High Frequency Oscillatory Ventilation (HFOV)",
+        "page": 164,
         "keywords": [
           "High Frequency Oscillatory Ventilation",
           "HFOV"
@@ -408,7 +448,8 @@
       {
         "id": "surfactant_replacement_therapy",
         "title": "Surfactant Replacement Therapy",
-        "page": 125,
+        "heading": "Surfactant Replacement Therapy",
+        "page": 168,
         "keywords": [
           "Surfactant Replacement Therapy",
           "Surfactant"
@@ -417,6 +458,7 @@
       {
         "id": "apnea_of_prematurity",
         "title": "Apnea of Prematurity",
+        "heading": "Apnea of Prematurity",
         "page": 170,
         "keywords": [
           "Apnea of Prematurity"
@@ -425,7 +467,8 @@
       {
         "id": "bronchopulmonary_dysplasia__chronic_lung_disease",
         "title": "Bronchopulmonary Dysplasia / Chronic Lung Disease",
-        "page": 124,
+        "heading": "Chronic Lung Disease or BPD",
+        "page": 173,
         "keywords": [
           "Chronic Lung Disease",
           "Bronchopulmonary Dysplasia"
@@ -434,7 +477,8 @@
       {
         "id": "air_leak_syndromes_pneumothorax_pie",
         "title": "Air Leak Syndromes (Pneumothorax, PIE)",
-        "page": 148,
+        "heading": "Air Leak Syndromes",
+        "page": 176,
         "keywords": [
           "Air Leak Syndromes",
           "Pneumothorax"
@@ -443,7 +487,8 @@
       {
         "id": "persistent_pulmonary_hypertension_pphn",
         "title": "Persistent Pulmonary Hypertension (PPHN)",
-        "page": 148,
+        "heading": "Persistent Pulmonary Hypertension of the Newborn",
+        "page": 180,
         "keywords": [
           "Persistent Pulmonary Hypertension",
           "PPHN"
@@ -452,7 +497,8 @@
       {
         "id": "congenital_diaphragmatic_hernia_cdh",
         "title": "Congenital Diaphragmatic Hernia (CDH)",
-        "page": 148,
+        "heading": "Congenital Diaphragmatic Hernia (CDH)",
+        "page": 188,
         "keywords": [
           "Congenital Diaphragmatic Hernia",
           "CDH"
@@ -461,6 +507,7 @@
       {
         "id": "congenital_chylothorax",
         "title": "Congenital Chylothorax",
+        "heading": "Congenital Chylothorax",
         "page": 192,
         "keywords": [
           "Congenital Chylothorax",
@@ -470,6 +517,7 @@
       {
         "id": "hydrops_fetalis",
         "title": "Hydrops Fetalis",
+        "heading": "Hydrops Fetalis",
         "page": 194,
         "keywords": [
           "Hydrops Fetalis"
@@ -478,7 +526,8 @@
       {
         "id": "pulmonary_hemorrhage_in_premature_infants",
         "title": "Pulmonary Hemorrhage in Premature Infants",
-        "page": 148,
+        "heading": "Pulmonary Hemorrhage in Premature Infants",
+        "page": 196,
         "keywords": [
           "Pulmonary Hemorrhage"
         ]
@@ -486,7 +535,8 @@
       {
         "id": "intrauterine_growth_restriction_iugr",
         "title": "Intrauterine Growth Restriction (IUGR)",
-        "page": 19,
+        "heading": "Babies Affected by Intrauterine Growth Restriction",
+        "page": 197,
         "keywords": [
           "Intrauterine Growth Restriction",
           "IUGR"
@@ -495,6 +545,7 @@
       {
         "id": "late_preterm_infant__care_and_management",
         "title": "Late Preterm Infant – Care and Management",
+        "heading": "Late Preterm Infant – Care and Management",
         "page": 199,
         "keywords": [
           "Late Preterm Infant"
@@ -508,12 +559,13 @@
     "title": "SECTION C: NICU - Cardiovascular",
     "category": "SECTION C: NICU - Cardiovascular",
     "icon": "local_hospital",
-    "pageStart": 1,
-    "pageEnd": 218,
+    "pageStart": 202,
+    "pageEnd": 231,
     "topics": [
       {
         "id": "hypotension_in_neonatal_population",
         "title": "Hypotension in Neonatal Population",
+        "heading": "Hypotension in Neonatal Population",
         "page": 203,
         "keywords": [
           "Hypotension in Neonatal Population"
@@ -522,6 +574,7 @@
       {
         "id": "ductdependent_congenital_heart_disease",
         "title": "Duct-Dependent Congenital Heart Disease",
+        "heading": "Duct-Dependent Congenital Heart Disease Lesions",
         "page": 207,
         "keywords": [
           "Duct-Dependent Congenital Heart Disease"
@@ -530,7 +583,8 @@
       {
         "id": "patent_ductus_arteriosus_pda",
         "title": "Patent Ductus Arteriosus (PDA)",
-        "page": 130,
+        "heading": "Patent Ductus Arteriosus",
+        "page": 212,
         "keywords": [
           "Patent Ductus Arteriosus",
           "PDA"
@@ -539,6 +593,7 @@
       {
         "id": "supraventricular_tachycardia_svt",
         "title": "Supraventricular Tachycardia (SVT)",
+        "heading": "Supraventricular Tachycardia",
         "page": 218,
         "keywords": [
           "Supraventricular Tachycardia",
@@ -548,7 +603,8 @@
       {
         "id": "shock_in_neonatal_population",
         "title": "Shock in Neonatal Population",
-        "page": 41,
+        "heading": "Neonatal Shock:",
+        "page": 222,
         "keywords": [
           "Shock",
           "Neonatal Shock"
@@ -557,7 +613,8 @@
       {
         "id": "hypertension_in_neonatal_population",
         "title": "Hypertension in Neonatal Population",
-        "page": 1,
+        "heading": "Neonatal Hypertension",
+        "page": 228,
         "keywords": [
           "Hypertension in Neonatal Population"
         ]
@@ -570,13 +627,14 @@
     "title": "SECTION C: NICU - GI & Nutrition",
     "category": "SECTION C: NICU - GI & Nutrition",
     "icon": "local_hospital",
-    "pageStart": 80,
-    "pageEnd": 250,
+    "pageStart": 232,
+    "pageEnd": 252,
     "topics": [
       {
         "id": "total_parenteral_nutrition_tpn",
         "title": "Total Parenteral Nutrition (TPN)",
-        "page": 80,
+        "heading": "Total Parenteral Nutrition:",
+        "page": 233,
         "keywords": [
           "Total Parenteral Nutrition",
           "TPN"
@@ -585,7 +643,8 @@
       {
         "id": "feeding_protocol",
         "title": "Feeding Protocol",
-        "page": 88,
+        "heading": "Feeding Protocol",
+        "page": 236,
         "keywords": [
           "Feeding Protocol",
           "Enteral Feeding"
@@ -594,6 +653,7 @@
       {
         "id": "breast_milk_fortification",
         "title": "Breast Milk Fortification",
+        "heading": "Breast Milk Fortification",
         "page": 240,
         "keywords": [
           "Breast Milk Fortification",
@@ -603,7 +663,8 @@
       {
         "id": "necrotizing_enterocolitis_nec",
         "title": "Necrotizing Enterocolitis (NEC)",
-        "page": 135,
+        "heading": "Necrotizing Enterocolitis (NEC)",
+        "page": 244,
         "keywords": [
           "Necrotizing Enterocolitis",
           "NEC"
@@ -612,6 +673,7 @@
       {
         "id": "liver_dysfunction_in_neonates",
         "title": "Liver Dysfunction in Neonates",
+        "heading": "Liver Dysfunction in Neonates",
         "page": 250,
         "keywords": [
           "Liver Dysfunction in Neonates"
@@ -625,12 +687,13 @@
     "title": "SECTION C: NICU - Hematology",
     "category": "SECTION C: NICU - Hematology",
     "icon": "local_hospital",
-    "pageStart": 67,
-    "pageEnd": 254,
+    "pageStart": 253,
+    "pageEnd": 270,
     "topics": [
       {
         "id": "blood_group_incompatibility_rh__abo",
         "title": "Blood Group Incompatibility (Rh / ABO)",
+        "heading": "Blood Group Incompatibility",
         "page": 254,
         "keywords": [
           "Blood Group Incompatibility"
@@ -639,7 +702,8 @@
       {
         "id": "coagulopathy_in_newborns",
         "title": "Coagulopathy in Newborns",
-        "page": 250,
+        "heading": "Coagulopathy in Newborns",
+        "page": 257,
         "keywords": [
           "Coagulopathy in Newborns",
           "Coagulopathy"
@@ -648,7 +712,8 @@
       {
         "id": "polycythemia_in_newborn",
         "title": "Polycythemia in Newborn",
-        "page": 148,
+        "heading": "Polycythemia in Newborn",
+        "page": 263,
         "keywords": [
           "Polycythemia in Newborn",
           "Polycythemia"
@@ -657,7 +722,8 @@
       {
         "id": "neonatal_thrombocytopenia",
         "title": "Neonatal Thrombocytopenia",
-        "page": 214,
+        "heading": "Neonatal Thrombocytopenia",
+        "page": 265,
         "keywords": [
           "Neonatal Thrombocytopenia",
           "Thrombocytopenia"
@@ -666,7 +732,8 @@
       {
         "id": "blood_transfusion_guidelines_in_nicu",
         "title": "Blood Transfusion Guidelines in NICU",
-        "page": 67,
+        "heading": "Blood Transfusion in NICU",
+        "page": 267,
         "keywords": [
           "Blood Transfusion in NICU",
           "Blood Transfusion"
@@ -680,12 +747,13 @@
     "title": "SECTION C: NICU - Infectious Diseases",
     "category": "SECTION C: NICU - Infectious Diseases",
     "icon": "local_hospital",
-    "pageStart": 272,
-    "pageEnd": 282,
+    "pageStart": 271,
+    "pageEnd": 283,
     "topics": [
       {
         "id": "late_onset_neonatal_infections_72h",
         "title": "Late Onset Neonatal Infections (>72h)",
+        "heading": "Late Onset Neonatal Infections (after 72 Hours of Age)",
         "page": 272,
         "keywords": [
           "Late Onset Neonatal Infections",
@@ -695,6 +763,7 @@
       {
         "id": "maternal_varicella",
         "title": "Maternal Varicella",
+        "heading": "Maternal Varicella",
         "page": 277,
         "keywords": [
           "Maternal Varicella"
@@ -703,6 +772,7 @@
       {
         "id": "rsv_prophylaxis_palivizumab",
         "title": "RSV Prophylaxis (Palivizumab)",
+        "heading": "RSV Prophylaxis for Prevention of Bronchiolitis",
         "page": 282,
         "keywords": [
           "RSV Prophylaxis",
@@ -717,12 +787,13 @@
     "title": "SECTION C: NICU - Neurology",
     "category": "SECTION C: NICU - Neurology",
     "icon": "local_hospital",
-    "pageStart": 64,
-    "pageEnd": 302,
+    "pageStart": 284,
+    "pageEnd": 304,
     "topics": [
       {
         "id": "cranial_ultrasonography",
         "title": "Cranial Ultrasonography",
+        "heading": "Cranial Ultrasonography",
         "page": 285,
         "keywords": [
           "Cranial Ultrasonography",
@@ -732,7 +803,8 @@
       {
         "id": "hypoxic_ischemic_encephalopathy_hie__hypothermia",
         "title": "Hypoxic Ischemic Encephalopathy (HIE) & Hypothermia",
-        "page": 181,
+        "heading": "Hypoxic Ischemic Encephalopathy (HIE)",
+        "page": 288,
         "keywords": [
           "Hypoxic Ischemic Encephalopathy",
           "HIE"
@@ -741,7 +813,8 @@
       {
         "id": "intraventricular_hemorrhage_ivh",
         "title": "Intraventricular Hemorrhage (IVH)",
-        "page": 64,
+        "heading": "Intraventricular Hemorrhage (IVH):",
+        "page": 295,
         "keywords": [
           "Intraventricular Hemorrhage",
           "IVH"
@@ -750,7 +823,8 @@
       {
         "id": "neonatal_seizures",
         "title": "Neonatal Seizures",
-        "page": 286,
+        "heading": "Neonatal Seizures",
+        "page": 298,
         "keywords": [
           "Neonatal Seizures"
         ]
@@ -758,6 +832,7 @@
       {
         "id": "congenital_hypotonia",
         "title": "Congenital Hypotonia",
+        "heading": "Congenital Hypotonia",
         "page": 302,
         "keywords": [
           "Congenital Hypotonia"
@@ -771,12 +846,13 @@
     "title": "SECTION C: NICU - Fluids & Electrolytes",
     "category": "SECTION C: NICU - Fluids & Electrolytes",
     "icon": "local_hospital",
-    "pageStart": 306,
-    "pageEnd": 320,
+    "pageStart": 305,
+    "pageEnd": 328,
     "topics": [
       {
         "id": "iv_fluids_principles__calculation",
         "title": "IV Fluids Principles & Calculation",
+        "heading": "IV Fluids Principles",
         "page": 306,
         "keywords": [
           "IV Fluids Principles",
@@ -786,6 +862,7 @@
       {
         "id": "hyperglycemia_in_newborn",
         "title": "Hyperglycemia in Newborn",
+        "heading": "Hyperglycemia in the Newborn",
         "page": 309,
         "keywords": [
           "Hyperglycemia in the Newborn"
@@ -794,6 +871,7 @@
       {
         "id": "sodium_imbalances_hyponatremia__hypernatremia",
         "title": "Sodium Imbalances (Hyponatremia / Hypernatremia)",
+        "heading": "Sodium Imbalances",
         "page": 311,
         "keywords": [
           "Sodium Imbalances"
@@ -802,6 +880,7 @@
       {
         "id": "potassium_imbalances_hypokalemia__hyperkalemia",
         "title": "Potassium Imbalances (Hypokalemia / Hyperkalemia)",
+        "heading": "Potassium Imbalances",
         "page": 316,
         "keywords": [
           "Potassium Imbalances"
@@ -810,6 +889,7 @@
       {
         "id": "approach_to_suspected_metabolic_disorder",
         "title": "Approach to Suspected Metabolic Disorder",
+        "heading": "Approach to Newborn with Suspected Metabolic Disorder",
         "page": 320,
         "keywords": [
           "Suspected Metabolic Disorder"
@@ -818,7 +898,8 @@
       {
         "id": "acute_kidney_injury_aki",
         "title": "Acute Kidney Injury (AKI)",
-        "page": 308,
+        "heading": "Acute Kidney Injury",
+        "page": 324,
         "keywords": [
           "Acute Kidney Injury",
           "AKI"
@@ -832,12 +913,13 @@
     "title": "SECTION C: NICU - Surgical Problems",
     "category": "SECTION C: NICU - Surgical Problems",
     "icon": "local_hospital",
-    "pageStart": 38,
-    "pageEnd": 339,
+    "pageStart": 329,
+    "pageEnd": 343,
     "topics": [
       {
         "id": "esophageal_atresia_ea__tef",
         "title": "Esophageal Atresia (EA / TEF)",
+        "heading": "Esophageal Atresia",
         "page": 330,
         "keywords": [
           "Esophageal Atresia"
@@ -846,6 +928,7 @@
       {
         "id": "omphalocele_management",
         "title": "Omphalocele Management",
+        "heading": "Omphalocele",
         "page": 333,
         "keywords": [
           "Omphalocele"
@@ -854,7 +937,8 @@
       {
         "id": "gastroschisis_management",
         "title": "Gastroschisis Management",
-        "page": 38,
+        "heading": "Gastroschisis",
+        "page": 336,
         "keywords": [
           "Gastroschisis"
         ]
@@ -862,6 +946,7 @@
       {
         "id": "myelomeningocele_mmc",
         "title": "Myelomeningocele (MMC)",
+        "heading": "Myelomeningocele (MMC)",
         "page": 339,
         "keywords": [
           "Myelomeningocele",
@@ -871,7 +956,8 @@
       {
         "id": "inguinal_hernia_in_newborns",
         "title": "Inguinal Hernia in Newborns",
-        "page": 38,
+        "heading": "Inguinal Hernia",
+        "page": 342,
         "keywords": [
           "Inguinal Hernia"
         ]
@@ -884,12 +970,13 @@
     "title": "SECTION D: Nursing Protocols",
     "category": "SECTION D: Nursing Protocols",
     "icon": "local_hospital",
-    "pageStart": 20,
-    "pageEnd": 413,
+    "pageStart": 344,
+    "pageEnd": 416,
     "topics": [
       {
         "id": "introducing_iv_access__cannulation",
         "title": "Introducing IV Access & Cannulation",
+        "heading": "Introducing IV Access",
         "page": 345,
         "keywords": [
           "Introducing IV Access"
@@ -898,6 +985,7 @@
       {
         "id": "arterial_puncture__sampling",
         "title": "Arterial Puncture / Sampling",
+        "heading": "Arterial Puncture/Sampling",
         "page": 349,
         "keywords": [
           "Arterial Puncture"
@@ -906,6 +994,7 @@
       {
         "id": "arterial_line_sampling__care",
         "title": "Arterial Line Sampling & Care",
+        "heading": "Arterial Line Sampling",
         "page": 352,
         "keywords": [
           "Arterial Line Sampling"
@@ -914,6 +1003,7 @@
       {
         "id": "heel_stick_capillary_blood_sampling",
         "title": "Heel Stick Capillary Blood Sampling",
+        "heading": "Heel Stick Capillary Blood Sampling",
         "page": 354,
         "keywords": [
           "Heel Stick Capillary"
@@ -922,6 +1012,7 @@
       {
         "id": "extravasation_injury_prevention__care",
         "title": "Extravasation Injury Prevention & Care",
+        "heading": "Extravasation Injury",
         "page": 357,
         "keywords": [
           "Extravasation Injury"
@@ -930,6 +1021,7 @@
       {
         "id": "central_line_procedures_uvc_uac__picc",
         "title": "Central Line Procedures (UVC, UAC & PICC)",
+        "heading": "Central Line Procedures (Umbilical Venous Line,",
         "page": 360,
         "keywords": [
           "Central Line Procedures"
@@ -938,6 +1030,7 @@
       {
         "id": "preparation_for_endotracheal_intubation",
         "title": "Preparation for Endotracheal Intubation",
+        "heading": "Preparation for Endotracheal Intubation",
         "page": 365,
         "keywords": [
           "Preparation for Endotracheal Intubation"
@@ -946,6 +1039,7 @@
       {
         "id": "care_of_mechanically_ventilated_baby",
         "title": "Care of Mechanically Ventilated Baby",
+        "heading": "Care of Mechanically Ventilated Baby",
         "page": 369,
         "keywords": [
           "Care of Mechanically Ventilated Baby"
@@ -954,7 +1048,8 @@
       {
         "id": "airway__endotracheal_suctioning",
         "title": "Airway & Endotracheal Suctioning",
-        "page": 20,
+        "heading": "Suction",
+        "page": 372,
         "keywords": [
           "Suction"
         ]
@@ -962,6 +1057,7 @@
       {
         "id": "preparation_for_chest_tube__drains",
         "title": "Preparation for Chest Tube & Drains",
+        "heading": "Preparation for Chest Tube and Care of Chest Drains",
         "page": 374,
         "keywords": [
           "Preparation for Chest Tube"
@@ -970,6 +1066,7 @@
       {
         "id": "blood_gas_monitoring__interpretation",
         "title": "Blood Gas Monitoring & Interpretation",
+        "heading": "Blood Gas Monitoring",
         "page": 376,
         "keywords": [
           "Blood Gas Monitoring"
@@ -978,6 +1075,7 @@
       {
         "id": "respiratory_assessment__monitoring",
         "title": "Respiratory Assessment & Monitoring",
+        "heading": "Respiratory Care: Respiratory Assessment and",
         "page": 377,
         "keywords": [
           "Respiratory Care: Respiratory Assessment"
@@ -986,6 +1084,7 @@
       {
         "id": "cooling_therapy_for_hie__nursing_perspectives",
         "title": "Cooling Therapy for HIE – Nursing Perspectives",
+        "heading": "Cooling Therapy for HIE – Nursing Perspectives",
         "page": 380,
         "keywords": [
           "Cooling Therapy for HIE"
@@ -994,6 +1093,7 @@
       {
         "id": "neonatal_skin_care_guidelines",
         "title": "Neonatal Skin Care Guidelines",
+        "heading": "Neonatal Skin Care",
         "page": 383,
         "keywords": [
           "Neonatal Skin Care"
@@ -1002,7 +1102,8 @@
       {
         "id": "thermoregulation__neutral_thermal_environment",
         "title": "Thermoregulation & Neutral Thermal Environment",
-        "page": 132,
+        "heading": "Thermoregulation and Neutral Thermal Environment",
+        "page": 391,
         "keywords": [
           "Thermoregulation"
         ]
@@ -1010,7 +1111,8 @@
       {
         "id": "incubator_humidity_guidelines",
         "title": "Incubator Humidity Guidelines",
-        "page": 132,
+        "heading": "Incubator Humidity",
+        "page": 398,
         "keywords": [
           "Incubator Humidity"
         ]
@@ -1018,6 +1120,7 @@
       {
         "id": "early_preparation_for_expected_sick_admission",
         "title": "Early Preparation for Expected Sick Admission",
+        "heading": "Early Preparation for Expected Admission of Premature",
         "page": 399,
         "keywords": [
           "Early Preparation for Expected Admission"
@@ -1026,7 +1129,8 @@
       {
         "id": "prevention_of_ivh__nursing_perspectives",
         "title": "Prevention of IVH – Nursing Perspectives",
-        "page": 295,
+        "heading": "Prevention of IVH – Nursing Perspectives",
+        "page": 402,
         "keywords": [
           "Prevention of IVH"
         ]
@@ -1034,6 +1138,7 @@
       {
         "id": "common_medication_infusions__dosing_tables",
         "title": "Common Medication Infusions & Dosing Tables",
+        "heading": "Common Medication Infusions",
         "page": 404,
         "keywords": [
           "Common Medication Infusions"
@@ -1042,6 +1147,7 @@
       {
         "id": "tips_to_avoid_medication_errors",
         "title": "Tips to Avoid Medication Errors",
+        "heading": "Tips to Avoid Medications Errors",
         "page": 413,
         "keywords": [
           "Tips to Avoid Medications Errors"
@@ -1056,11 +1162,12 @@
     "category": "SECTION E: Humanitarian Emergency",
     "icon": "local_hospital",
     "pageStart": 417,
-    "pageEnd": 417,
+    "pageEnd": 418,
     "topics": [
       {
         "id": "referral_barriers_in_humanitarian_emergency",
         "title": "Referral Barriers in Humanitarian Emergency",
+        "heading": "Referral barriers for maternal- neonatal care in humanitarian",
         "page": 417,
         "keywords": [
           "Referral barriers for maternal"
@@ -1075,11 +1182,12 @@
     "category": "SECTION F: Maternal Mental Health",
     "icon": "local_hospital",
     "pageStart": 419,
-    "pageEnd": 419,
+    "pageEnd": 420,
     "topics": [
       {
         "id": "maternal_mental_health_protocols",
         "title": "Maternal Mental Health Protocols",
+        "heading": "Maternal Mental Health Disorders: Availability and",
         "page": 419,
         "keywords": [
           "Maternal mental health"

@@ -1,11 +1,12 @@
-const CACHE_NAME = 'neonatal-protocol-v1';
+const CACHE_NAME = 'neonatal-protocol-v2';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './style.css',
   './app.js',
+  './search.js',
+  './emergency-data.js',
   './protocols.json',
-  './neonatal_drugs.json',
   './pages_text.json'
 ];
 
