@@ -12,11 +12,14 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Neonatal Protocol">
 
+  <link rel="icon" type="image/png" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+
   <!-- Web App Manifest -->
   <link rel="manifest" href="manifest.json">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=1.1.0">
+  <link rel="stylesheet" href="style.css?v=1.2.0">
 </head>
 <body>
 
@@ -68,20 +71,35 @@
   <!-- TAB 3: HIGH-RES PAGE VIEWER -->
   <main id="screen-pdf" class="screen-view">
     <div class="pdf-viewer-bar">
-      <button id="pdf-prev-btn" class="ctrl-btn">◀ Previous</button>
+      <button id="pdf-prev-btn" class="ctrl-btn" aria-label="Previous page">◀<span class="ctrl-label"> Previous</span></button>
       <div class="pdf-page-indicator" id="pdf-page-indicator">Page 1 of 420</div>
-      <button id="pdf-jump-btn" class="ctrl-btn jump-btn">Jump Page 🔢</button>
-      <button id="pdf-next-btn" class="ctrl-btn">Next ▶</button>
+      <button id="pdf-jump-btn" class="ctrl-btn jump-btn" aria-label="Jump to a page"><span class="ctrl-label">Jump Page </span>🔢</button>
+      <button id="night-btn" class="ctrl-btn night-btn" title="Night mode" aria-label="Night mode" aria-pressed="false">🌙</button>
+      <button id="pdf-next-btn" class="ctrl-btn" aria-label="Next page"><span class="ctrl-label">Next </span>▶</button>
     </div>
-    <div class="pdf-image-container">
-      <img id="pdf-page-img" src="pages/page_0.webp" alt="Protocol Page">
+    <div class="pdf-image-container" id="pdf-image-container">
+      <div id="pdf-spinner" class="pdf-spinner" style="display: none;"></div>
+      <div id="pdf-error" class="pdf-error">
+        <p id="pdf-error-text">The page could not be drawn. Try again.</p>
+        <button id="pdf-retry-btn" class="ctrl-btn jump-btn">Try again</button>
+      </div>
+      <canvas id="pdf-page-canvas" class="pdf-page-canvas" role="img" aria-label="Protocol page"></canvas>
     </div>
   </main>
 
 </div>
 
-<script src="search.js?v=1.1.0"></script>
-<script src="emergency-data.js?v=1.1.0"></script>
-<script src="app.js?v=1.1.0"></script>
+<script src="search.js?v=1.2.0"></script>
+<script src="emergency-data.js?v=1.2.0"></script>
+<script src="app.js?v=1.2.0"></script>
+
+<!-- Offline: the worker keeps the app, the book and PDF.js on the phone -->
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js').catch((err) => console.warn('[PWA] Service worker not registered:', err));
+    });
+  }
+</script>
 </body>
 </html>

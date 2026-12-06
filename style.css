@@ -17,6 +17,10 @@
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
+html, body {
+  overscroll-behavior-x: none;
+}
+
 body {
   background-color: var(--bg-color);
   color: var(--text-main);
@@ -347,6 +351,8 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 .ctrl-btn {
@@ -364,6 +370,22 @@ body {
   background: var(--emerald-accent);
 }
 
+/* On a phone the bar shows arrows and icons only, so it stays on one row. */
+@media (max-width: 520px) {
+  .ctrl-label {
+    display: none;
+  }
+
+  .pdf-viewer-bar {
+    padding: 8px 12px;
+  }
+
+  .ctrl-btn {
+    padding: 8px 14px;
+    font-size: 15px;
+  }
+}
+
 .pdf-page-indicator {
   font-size: 13px;
   font-weight: 700;
@@ -371,16 +393,74 @@ body {
 
 .pdf-image-container {
   flex: 1;
+  position: relative;
   background: #0f172a;
   display: flex;
   justify-content: center;
   align-items: center;
   overflow: auto;
+  overscroll-behavior: contain;
 }
 
-.pdf-image-container img {
+.pdf-page-canvas {
+  display: block;
   max-width: 100%;
   max-height: 100%;
-  object-fit: contain;
+  width: auto;
+  height: auto;
+  background: #ffffff;
   box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Night mode: white becomes near black and black becomes soft white (same look as the other apps). */
+body.night-view .pdf-page-canvas {
+  filter: invert(0.9) hue-rotate(180deg);
+  box-shadow: none;
+}
+
+body.night-view .pdf-image-container {
+  background: #050810;
+}
+
+.night-btn[aria-pressed="true"] {
+  background: var(--primary-color);
+}
+
+.pdf-spinner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 36px;
+  height: 36px;
+  margin: -18px 0 0 -18px;
+  border: 4px solid rgba(255,255,255,0.25);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation: pdf-spin 0.8s linear infinite;
+  z-index: 2;
+}
+
+@keyframes pdf-spin {
+  to { transform: rotate(360deg); }
+}
+
+.pdf-error {
+  position: absolute;
+  inset: 0;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 24px;
+  text-align: center;
+  color: #e2e8f0;
+  background: #0f172a;
+  z-index: 3;
+}
+
+.pdf-error.show {
+  display: flex;
 }
