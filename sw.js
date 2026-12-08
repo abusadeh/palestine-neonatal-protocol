@@ -1,10 +1,11 @@
-const CACHE_NAME = 'neonatal-protocol-v1.2.0';
+const CACHE_NAME = 'neonatal-protocol-v1.2.1';
 
-// The book and the PDF.js library never change between releases, so they live in a cache of their own
-// that a new release keeps. Change the number in its name only if one of these files changes.
-const BOOK_CACHE = 'neonatal-book-1';
+// The book and the PDF.js library hardly ever change, so they live in a cache of their own that a new
+// release keeps. The code after "book" is the start of the PDF's SHA-256: when the book file changes,
+// change it here (twice) and in app.js, so no device keeps showing the old book. A test checks this.
+const BOOK_CACHE = 'neonatal-book-29471ee7';
 const BOOK_ASSETS = [
-  './protocol.pdf',
+  './protocol.pdf?book=29471ee7',
   './lib/pdf.min.mjs',
   './lib/pdf.worker.min.mjs'
 ];
@@ -12,10 +13,10 @@ const BOOK_ASSETS = [
 const CORE_ASSETS = [
   './',
   './index.html',
-  './style.css?v=1.2.0',
-  './search.js?v=1.2.0',
-  './emergency-data.js?v=1.2.0',
-  './app.js?v=1.2.0',
+  './style.css?v=1.2.1',
+  './search.js?v=1.2.1',
+  './emergency-data.js?v=1.2.1',
+  './app.js?v=1.2.1',
   './manifest.json',
   './protocols.json',
   './pages_text.json',
@@ -74,7 +75,7 @@ self.addEventListener('fetch', event => {
   const isImage = url.pathname.endsWith('.png') || url.pathname.endsWith('.ico');
 
   if (isBookFile) {
-    // The book and PDF.js: cache-first, they never change
+    // The book and PDF.js: cache-first, each address always holds the same bytes
     event.respondWith(cacheFirst(event.request, BOOK_CACHE));
   } else if (isImage) {
     event.respondWith(cacheFirst(event.request, CACHE_NAME));

@@ -7,6 +7,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
+const crypto = require("node:crypto");
 const path = require("node:path");
 const { exists, readText } = require("./helpers.js");
 
@@ -54,12 +55,20 @@ test("one version number everywhere, so no file is served stale next to a new on
 });
 
 test("the service worker keeps the whole app, the book and PDF.js for offline use", () => {
-  for (const asset of ["./index.html", "./protocols.json", "./pages_text.json", "./protocol.pdf", "./lib/pdf.min.mjs", "./lib/pdf.worker.min.mjs"]) {
+  for (const asset of ["./index.html", "./protocols.json", "./pages_text.json", "./lib/pdf.min.mjs", "./lib/pdf.worker.min.mjs"]) {
     assert.ok(serviceWorker.includes(`'${asset}'`), `${asset} is not pre-cached`);
   }
   assert.match(serviceWorker, /BOOK_CACHE/, "the book needs a cache that survives a release");
   assert.match(serviceWorker, /key !== BOOK_CACHE/, "a new release must keep the book cache");
   assert.match(serviceWorker, /\.pdf/, "the PDF needs its own caching rule");
+});
+
+test("the book's address carries its fingerprint, so a changed book is never answered from an old cache", () => {
+  const fingerprint = crypto.createHash("sha256").update(fs.readFileSync(path.join(siteDir, "protocol.pdf"))).digest("hex").slice(0, 8);
+  const address = `protocol.pdf?book=${fingerprint}`;
+  assert.equal(appJs.match(/const BOOK_PDF = "([^"]+)"/)?.[1], address);
+  assert.ok(serviceWorker.includes(`'./${address}'`), "the service worker must pre-cache the address the app asks for");
+  assert.ok(serviceWorker.includes(`BOOK_CACHE = 'neonatal-book-${fingerprint}'`), "the old book must be thrown away with its cache");
 });
 
 test("every id that app.js looks up exists in index.html", () => {

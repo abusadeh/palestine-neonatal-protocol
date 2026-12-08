@@ -5,7 +5,7 @@ const totalPages = 420;
 let currentCategory = "All";
 
 // Every page is drawn from the book's PDF with PDF.js.
-const BOOK_PDF = "protocol.pdf";
+const BOOK_PDF = "protocol.pdf?book=29471ee7";
 const NIGHT_KEY = "neonatal_night";
 const SWIPE_DISTANCE = 72; // CSS pixels a finger must travel sideways to turn the page
 const MAX_CANVAS_PIXELS = 2600; // widest bitmap we draw, to keep memory in check
