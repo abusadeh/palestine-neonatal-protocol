@@ -19,7 +19,7 @@
   <link rel="manifest" href="manifest.json">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=1.2.1">
+  <link rel="stylesheet" href="style.css?v=1.3.0">
 </head>
 <body>
 
@@ -28,21 +28,16 @@
   <!-- TOP BAR -->
   <header class="app-header">
     <div class="header-brand">
+      <button id="back-btn" class="back-btn" aria-label="Back to the list">←</button>
       <div class="brand-badge">2025 Ed</div>
       <div class="title-group">
         <span class="main-title">Palestine Neonatal Protocol</span>
         <span class="sub-title">Ministry of Health • Standardized NICU Manual</span>
       </div>
     </div>
-
-    <div class="top-nav-tabs">
-      <button id="tab-btn-protocols" class="nav-pill active">📖 Handbook</button>
-      <button id="tab-btn-emergency" class="nav-pill emergency-pill">🚨 Emergency</button>
-      <button id="tab-btn-pdf" class="nav-pill">📄 PDF Viewer</button>
-    </div>
   </header>
 
-  <!-- TAB 1: PROTOCOLS & SEARCH -->
+  <!-- THE LIST: SEARCH AND TOPICS -->
   <main id="screen-protocols" class="screen-view active">
     <div class="search-section">
       <div class="search-box-wrapper">
@@ -61,14 +56,7 @@
     </div>
   </main>
 
-  <!-- TAB 2: EMERGENCY BUNDLES -->
-  <main id="screen-emergency" class="screen-view">
-    <div class="emergency-container" id="emergency-cards-list">
-      <!-- Injected dynamically -->
-    </div>
-  </main>
-
-  <!-- TAB 3: HIGH-RES PAGE VIEWER -->
+  <!-- THE PAGE, DRAWN FROM THE BOOK'S PDF -->
   <main id="screen-pdf" class="screen-view">
     <div class="pdf-viewer-bar">
       <button id="pdf-prev-btn" class="ctrl-btn" aria-label="Previous page">◀<span class="ctrl-label"> Previous</span></button>
@@ -89,9 +77,8 @@
 
 </div>
 
-<script src="search.js?v=1.2.1"></script>
-<script src="emergency-data.js?v=1.2.1"></script>
-<script src="app.js?v=1.2.1"></script>
+<script src="search.js?v=1.3.0"></script>
+<script src="app.js?v=1.3.0"></script>
 
 <!-- Offline: the worker keeps the app, the book and PDF.js on the phone -->
 <script>

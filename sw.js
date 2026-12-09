@@ -1,11 +1,11 @@
-const CACHE_NAME = 'neonatal-protocol-v1.2.1';
+const CACHE_NAME = 'neonatal-protocol-v1.3.0';
 
 // The book and the PDF.js library hardly ever change, so they live in a cache of their own that a new
 // release keeps. The code after "book" is the start of the PDF's SHA-256: when the book file changes,
 // change it here (twice) and in app.js, so no device keeps showing the old book. A test checks this.
-const BOOK_CACHE = 'neonatal-book-29471ee7';
+const BOOK_CACHE = 'neonatal-book-7c288b5d';
 const BOOK_ASSETS = [
-  './protocol.pdf?book=29471ee7',
+  './protocol.pdf?book=7c288b5d',
   './lib/pdf.min.mjs',
   './lib/pdf.worker.min.mjs'
 ];
@@ -13,10 +13,9 @@ const BOOK_ASSETS = [
 const CORE_ASSETS = [
   './',
   './index.html',
-  './style.css?v=1.2.1',
-  './search.js?v=1.2.1',
-  './emergency-data.js?v=1.2.1',
-  './app.js?v=1.2.1',
+  './style.css?v=1.3.0',
+  './search.js?v=1.3.0',
+  './app.js?v=1.3.0',
   './manifest.json',
   './protocols.json',
   './pages_text.json',

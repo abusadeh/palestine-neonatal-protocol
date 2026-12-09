@@ -2,7 +2,6 @@
   --primary-color: #0284c7;
   --primary-dark: #0f172a;
   --emerald-accent: #059669;
-  --red-emergency: #dc2626;
   --bg-color: #f8fafc;
   --card-bg: #ffffff;
   --text-main: #0f172a;
@@ -34,7 +33,7 @@ body {
   height: 100vh;
 }
 
-/* HEADER & TOP NAV */
+/* HEADER */
 .app-header {
   background-color: var(--primary-dark);
   color: #ffffff;
@@ -77,32 +76,29 @@ body {
   color: #94a3b8;
 }
 
-.top-nav-tabs {
-  display: flex;
-  gap: 6px;
-  overflow-x: auto;
-}
-
-.nav-pill {
-  background: rgba(255, 255, 255, 0.1);
-  color: #e2e8f0;
-  border: none;
-  padding: 8px 14px;
-  border-radius: 8px;
-  font-size: 13px;
-  font-weight: 600;
-  cursor: pointer;
-  white-space: nowrap;
-  transition: all 0.2s;
-}
-
-.nav-pill.active {
-  background: var(--primary-color);
+.back-btn {
+  display: none;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.12);
   color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 22px;
+  cursor: pointer;
 }
 
-.nav-pill.emergency-pill.active {
-  background: var(--red-emergency);
+body.viewing .back-btn {
+  display: flex;
+}
+
+/* On a page the header is one slim line, so the page gets the room */
+body.viewing .brand-badge,
+body.viewing .sub-title {
+  display: none;
 }
 
 /* SCREEN VIEWS */
@@ -286,61 +282,6 @@ body {
 .search-result .page-badge {
   border: none;
   white-space: nowrap;
-}
-
-/* EMERGENCY CARDS */
-.emergency-container {
-  padding: 16px;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-.emergency-card {
-  background: #ffffff;
-  border: 1px solid var(--border-color);
-  border-radius: 12px;
-  padding: 14px;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-}
-
-.emergency-card.red-border {
-  border-left: 4px solid var(--red-emergency);
-}
-
-.emergency-card.navy-border {
-  border-left: 4px solid var(--primary-dark);
-}
-
-.emergency-card.blue-border {
-  border-left: 4px solid var(--primary-color);
-}
-
-.emergency-title {
-  font-size: 16px;
-  font-weight: 800;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 8px;
-}
-
-.btn-pdf-jump {
-  background: var(--primary-dark);
-  color: #ffffff;
-  border: none;
-  padding: 4px 10px;
-  border-radius: 6px;
-  font-size: 11px;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.emergency-text {
-  font-size: 13px;
-  line-height: 1.5;
-  color: #334155;
-  white-space: pre-line;
 }
 
 /* PDF VIEWER SCREEN */

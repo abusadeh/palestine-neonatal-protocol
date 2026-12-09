@@ -42,13 +42,11 @@ test("one version number everywhere, so no file is served stale next to a new on
   const found = {
     "index.html style.css": indexHtml.match(/style\.css\?v=([\d.]+)/)?.[1],
     "index.html search.js": indexHtml.match(/search\.js\?v=([\d.]+)/)?.[1],
-    "index.html emergency-data.js": indexHtml.match(/emergency-data\.js\?v=([\d.]+)/)?.[1],
     "index.html app.js": indexHtml.match(/app\.js\?v=([\d.]+)/)?.[1],
     "sw.js CACHE_NAME": serviceWorker.match(/CACHE_NAME = 'neonatal-protocol-v([\d.]+)'/)?.[1],
     "sw.js style.css": serviceWorker.match(/style\.css\?v=([\d.]+)/)?.[1],
     "sw.js app.js": serviceWorker.match(/app\.js\?v=([\d.]+)/)?.[1],
     "sw.js search.js": serviceWorker.match(/search\.js\?v=([\d.]+)/)?.[1],
-    "sw.js emergency-data.js": serviceWorker.match(/emergency-data\.js\?v=([\d.]+)/)?.[1],
   };
   for (const [where, version] of Object.entries(found)) assert.ok(version, `no version found in ${where}`);
   assert.equal(new Set(Object.values(found)).size, 1, JSON.stringify(found, null, 2));

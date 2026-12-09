@@ -5,7 +5,7 @@ const totalPages = 420;
 let currentCategory = "All";
 
 // Every page is drawn from the book's PDF with PDF.js.
-const BOOK_PDF = "protocol.pdf?book=29471ee7";
+const BOOK_PDF = "protocol.pdf?book=7c288b5d";
 const NIGHT_KEY = "neonatal_night";
 const SWIPE_DISTANCE = 72; // CSS pixels a finger must travel sideways to turn the page
 const MAX_CANVAS_PIXELS = 2600; // widest bitmap we draw, to keep memory in check
@@ -15,9 +15,9 @@ let pdfCanvas = null;
 
 document.addEventListener("DOMContentLoaded", async () => {
   pdfCanvas = document.getElementById("pdf-page-canvas");
-  setupTabs();
+  history.replaceState(null, ""); // a reload starts on the list, whatever the history says
+  setupControls();
   setupViewer();
-  renderEmergencyCards();
   updatePageControls();
   loadBook().catch(() => {}); // start reading the book now so the first page opens quickly
   await loadData();
@@ -25,25 +25,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   renderProtocols(document.getElementById("protocol-search-input").value.trim());
 });
 
-function setupTabs() {
-  const tabs = [
-    { btn: "tab-btn-protocols", screen: "screen-protocols" },
-    { btn: "tab-btn-emergency", screen: "screen-emergency" },
-    { btn: "tab-btn-pdf", screen: "screen-pdf" }
-  ];
-
-  tabs.forEach(t => {
-    document.getElementById(t.btn).addEventListener("click", () => {
-      tabs.forEach(x => {
-        document.getElementById(x.btn).classList.remove("active");
-        document.getElementById(x.screen).classList.remove("active");
-      });
-      document.getElementById(t.btn).classList.add("active");
-      document.getElementById(t.screen).classList.add("active");
-      if (t.btn === "tab-btn-pdf" && drawnPage !== currentPage) drawPage(currentPage);
-    });
-  });
-
+function setupControls() {
   // Search input event
   const searchInput = document.getElementById("protocol-search-input");
   const clearBtn = document.getElementById("clear-search-btn");
@@ -216,16 +198,33 @@ function renderSearchResults(container, searchQuery) {
   });
 }
 
+// The app has two screens: the list of topics and the page viewer. The page opens on top of the list,
+// so the phone's own Back button (and the arrow in the header) return to the list where it was left.
+let listScrollTop = 0;
+
+function showScreen(name) {
+  const list = document.getElementById("screen-protocols");
+  const viewing = name === "viewer";
+  if (viewing && !document.body.classList.contains("viewing")) listScrollTop = list.scrollTop;
+  list.classList.toggle("active", !viewing);
+  document.getElementById("screen-pdf").classList.toggle("active", viewing);
+  document.body.classList.toggle("viewing", viewing);
+  if (!viewing) list.scrollTop = listScrollTop;
+}
+
+function goBackToList() {
+  if (history.state && history.state.viewer) history.back();
+  else showScreen("list");
+}
+
 function openPdfPage(pageNum) {
   currentPage = Math.max(1, Math.min(totalPages, pageNum));
   updatePageControls();
 
-  // Switch to PDF tab
-  document.querySelectorAll(".nav-pill").forEach(b => b.classList.remove("active"));
-  document.querySelectorAll(".screen-view").forEach(s => s.classList.remove("active"));
-  document.getElementById("tab-btn-pdf").classList.add("active");
-  document.getElementById("screen-pdf").classList.add("active");
-
+  if (!document.body.classList.contains("viewing")) {
+    history.pushState({ viewer: true }, "");
+    showScreen("viewer");
+  }
   drawPage(currentPage);
 }
 
@@ -321,6 +320,12 @@ function setupViewer() {
   const container = document.getElementById("pdf-image-container");
 
   document.getElementById("pdf-retry-btn").addEventListener("click", () => drawPage(currentPage));
+  document.getElementById("back-btn").addEventListener("click", goBackToList);
+  window.addEventListener("popstate", () => {
+    const viewing = Boolean(history.state && history.state.viewer);
+    showScreen(viewing ? "viewer" : "list");
+    if (viewing && drawnPage !== currentPage) drawPage(currentPage);
+  });
 
   // Swipe sideways to turn the page. Pinch-zoom keeps working: while the page is zoomed in,
   // a sideways drag moves around the page instead of turning it.
@@ -371,24 +376,5 @@ function setupViewer() {
     nightMode = !nightMode;
     try { localStorage.setItem(NIGHT_KEY, nightMode ? "1" : "0"); } catch (e) { /* private mode: keep it for this visit only */ }
     applyNight();
-  });
-}
-
-function renderEmergencyCards() {
-  const container = document.getElementById("emergency-cards-list");
-  container.innerHTML = "";
-
-  EMERGENCY_CARDS.forEach(e => {
-    const jumpBtn = element("button", "btn-pdf-jump", `PDF p.${e.page}`);
-    jumpBtn.addEventListener("click", () => openPdfPage(e.page));
-
-    const title = element("div", "emergency-title");
-    title.appendChild(element("span", "", e.title));
-    title.appendChild(jumpBtn);
-
-    const card = element("div", `emergency-card ${e.border}`);
-    card.appendChild(title);
-    card.appendChild(element("div", "emergency-text", e.text));
-    container.appendChild(card);
   });
 }
